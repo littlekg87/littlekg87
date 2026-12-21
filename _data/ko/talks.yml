@@ -11,12 +11,54 @@
 #        authors: "김근하 · 홍길동"  공동 발표일 때만
 #        featured: true
 # ─────────────────────────────────────────────────────────────
+- date: "2026.12.17"
+  kind: "국내학술대회"
+  title: "디지털역사학 수업의 설계 전략과 학습 모듈 구성"
+  venue: "인문학 단체 연합학술대회 「AI시대에 인문학의 당면 과제와 발전 방안」, 연세대학교"
+  slides: "https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_DigitalHistory_Education"
+
+- date: "2026.12.11"
+  kind: "국내학술대회"
+  title: "AI역사학의 기술적 토대: 데이터, 컴퓨팅, 모델의 구축과 운영"
+  venue: "AI 인문학의 현재와 미래, 서울대학교"
+  slides: "https://littlekg87.github.io/lecture/HumanitiesComputing/"
+  github: "https://github.com/littlekg87/lecture/tree/main/HumanitiesComputing"
+
+- date: "2026.11.28"
+  kind: "국내학술대회"
+  title: "역사학 RAG에서의 파인튜닝 임베딩 문제"
+  venue: "KADH 2026, 인하대학교"
+  slides: "https://littlekg87.github.io/lecture/KADH2026/"
+  github: "https://github.com/littlekg87/lecture/tree/main/KADH2026"
+
+- date: "2026.11.09"
+  kind: "특강"
+  title: "AI 시대의 역사 연구"
+  venue: "고려대학교 K-MOOC 특강"
+  slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
+
+- date: "2026.10.30"
+  kind: "학술발표"
+  title: "검색하는 아카이브에서 질문하는 아카이브로: RAG기반 조선왕조실록 AI챗봇 설계 연구 사례"
+  venue: "율곡국학진흥원 「AI 시대의 지역 데이터와 디지털 아카이브」"
+  slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_Yulgok/"
+  github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_Yulgok"
+
+- date: "2026.10.28"
+  kind: "콜로키움"
+  title: "AI 시대의 역사 연구"
+  venue: "부산대학교 디지털인문학센터 콜로키움"
+  slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
+
 - date: "2026.10.23"
   kind: "특강"
   title: "역사데이터와 AI의 융합은 가능한가? : 조선왕조실록 AI챗봇 설계 사례"
   venue: "KOSSDA 제21회 데이터페어"
-  slides: "https://littlekg87.github.io/lecture/2026_KOSSDA/"
-  github: "https://github.com/littlekg87/lecture/tree/main/2026_KOSSDA"
+  slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_KOSSDA/"
+  github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_KOSSDA"
 
 - date: "2026.10.22"
   kind: "특강"
@@ -36,6 +78,8 @@
   kind: "특강"
   title: "마법지팡이를 든 역사학자"
   venue: "서울대학교 '한국사의 새로운 해석'"
+  slides: "https://littlekg87.github.io/lecture/2026_Student_Lecture/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_Student_Lecture"
 
 - date: "2026.10.15"
   kind: "워크숍"
@@ -55,13 +99,15 @@
   kind: "특강"
   title: "AI시대의 역사연구"
   venue: "서강대학교 사학과, 서강대학교 디지털역사연구소 콜로키움"
+  slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
 
 - date: "2026.09.15"
   kind: "특강"
   title: "검색하는 사료에서 질문하는 사료로: 조선왕조실록 RAG 기반 연구 인터페이스 설계"
   venue: "단국대학교 한문교육연구소 제24회 한연포럼"
-  slides: "https://littlekg87.github.io/lecture/2026_HanyeonForum/"
-  github: "https://github.com/littlekg87/lecture/tree/main/2026_HanyeonForum"
+  slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_HanyeonForum/"
+  github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_HanyeonForum"
 
 - date: "2026.09.14"
   kind: "특강"

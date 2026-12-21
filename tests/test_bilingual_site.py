@@ -48,7 +48,7 @@ class BilingualSiteTests(unittest.TestCase):
         for lang in ['ko', 'en']:
             talks = self.data(lang, 'talks')
             linked = [x for x in talks if x.get('slides')]
-            self.assertEqual(len(linked), 10)
+            self.assertGreaterEqual(len(linked), 18)
             section = self.pages[lang].split('id="talks">')[1].split('</section>')[0]
             for talk in linked:
                 title = html.escape(talk['title'])

@@ -214,6 +214,7 @@ def main():
                                "박사학위논문": "Ph.D. thesis", "석사학위논문": "Master's thesis",
                                "KCI등재후보": "KCI candidate", "특강": "Lecture", "워크숍": "Workshop",
                                "국내학술대회": "Domestic conference", "국제학술대회": "International conference",
+                               "학술발표": "Academic talk", "콜로키움": "Colloquium",
                                "비교과강좌": "Extracurricular course", "토론": "Discussion"})
             return labels.get(kind, kind)
 

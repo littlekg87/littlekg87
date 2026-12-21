@@ -1,11 +1,65 @@
+- date: "2026.12.17"
+  kind: "국내학술대회"
+  title: "Designing Undergraduate Digital History Courses and Learning Modules"
+  venue: "Joint Humanities Conference on Challenges and Directions for the Humanities in the Age of AI, Yonsei University"
+  original_title: "디지털역사학 수업의 설계 전략과 학습 모듈 구성"
+  translated_title: true
+  slides: "https://littlekg87.github.io/lecture/2026_DigitalHistory_Education/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_DigitalHistory_Education"
+
+- date: "2026.12.11"
+  kind: "국내학술대회"
+  title: "Technical Foundations of AI in Historical Research: Building and Managing Data, Computing Infrastructure, and Models"
+  venue: "The Present and Future of AI in the Humanities, Seoul National University"
+  original_title: "AI역사학의 기술적 토대: 데이터, 컴퓨팅, 모델의 구축과 운영"
+  translated_title: true
+  slides: "https://littlekg87.github.io/lecture/HumanitiesComputing/"
+  github: "https://github.com/littlekg87/lecture/tree/main/HumanitiesComputing"
+
+- date: "2026.11.28"
+  kind: "국내학술대회"
+  title: "Fine-Tuned Embeddings in Historical RAG"
+  venue: "KADH 2026, Inha University"
+  original_title: "역사학 RAG에서의 파인튜닝 임베딩 문제"
+  translated_title: true
+  slides: "https://littlekg87.github.io/lecture/KADH2026/"
+  github: "https://github.com/littlekg87/lecture/tree/main/KADH2026"
+
+- date: "2026.11.09"
+  kind: "특강"
+  title: "Historical Research in the Age of AI"
+  venue: "K-MOOC Guest Lecture, Korea University"
+  original_title: "AI 시대의 역사 연구"
+  translated_title: true
+  slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
+
+- date: "2026.10.30"
+  kind: "학술발표"
+  title: "From Searchable to Askable Archives: Designing a RAG-Based AI Chatbot for the Annals of the Joseon Dynasty"
+  venue: "Regional Data and Digital Archives in the Age of AI, Yulgok Institute of Korean Studies"
+  original_title: "검색하는 아카이브에서 질문하는 아카이브로: RAG기반 조선왕조실록 AI챗봇 설계 연구 사례"
+  translated_title: true
+  slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_Yulgok/"
+  github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_Yulgok"
+
+- date: "2026.10.28"
+  kind: "콜로키움"
+  title: "Historical Research in the Age of AI"
+  venue: "Digital Humanities Center Colloquium, Pusan National University"
+  original_title: "AI 시대의 역사 연구"
+  translated_title: true
+  slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
+
 - date: 2026.10.23
   kind: 특강
   title: Can Historical Data and AI Work Together? Designing an AI Chatbot for the Annals of the Joseon Dynasty
   venue: KOSSDA, 21st Data Fair
   original_title: '역사데이터와 AI의 융합은 가능한가? : 조선왕조실록 AI챗봇 설계 사례'
   translated_title: true
-  slides: "https://littlekg87.github.io/lecture/2026_KOSSDA/"
-  github: "https://github.com/littlekg87/lecture/tree/main/2026_KOSSDA"
+  slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_KOSSDA/"
+  github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_KOSSDA"
 
 - date: 2026.10.22
   kind: 특강
@@ -31,6 +85,9 @@
   venue: Seoul National University, New Interpretations of Korean History
   original_title: 마법지팡이를 든 역사학자
   translated_title: true
+  slides: "https://littlekg87.github.io/lecture/2026_Student_Lecture/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_Student_Lecture"
+
 - date: 2026.10.15
   kind: 워크숍
   title: Possibilities for Historical Research in the Age of AI
@@ -55,6 +112,9 @@
   venue: Department of History and Institute of Digital History, Sogang University · Colloquium
   original_title: AI시대의 역사연구
   translated_title: true
+  slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
+  github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
+
 - date: 2026.09.15
   kind: 특강
   title: 'From Searchable Sources to Askable Sources: Designing a RAG Research Interface for the Annals of the Joseon
@@ -62,8 +122,8 @@
   venue: Institute for Han-Character Education Research, Dankook University · 24th Hanyeon Forum
   original_title: '검색하는 사료에서 질문하는 사료로: 조선왕조실록 RAG 기반 연구 인터페이스 설계'
   translated_title: true
-  slides: "https://littlekg87.github.io/lecture/2026_HanyeonForum/"
-  github: "https://github.com/littlekg87/lecture/tree/main/2026_HanyeonForum"
+  slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_HanyeonForum/"
+  github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_HanyeonForum"
 
 - date: 2026.09.14
   kind: 특강
