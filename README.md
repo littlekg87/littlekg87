@@ -67,6 +67,9 @@ The English titles follow the applications. See [patent details](https://kunslab
 
 ### 🔎 Research Areas and Current Projects
 
+- **The Formation, Expansion, and Reconfiguration of the ‘Carbon Regime’ in Modern and Contemporary East Asia**<br>
+  Since 2026, I have served as a co-investigator on this project led by Professor Eunsung Cho at Sogang University’s Institute of Digital History. The project is supported by the Ministry of Education and the National Research Foundation of Korea through the Humanities and Social Sciences Research Institute Support Program.
+
 - **Military Service and Substitution in Early Joseon Korea**  
   Examining the transformation of Joseon’s household-based military mobilization system through *daerip* (代立), the practice of employing substitutes to perform military service. This research investigates the hidden costs and unequal distribution of military obligations, the emergence of a market for military labor, and the gradual standardization of substitution fees. It explains how direct mobilization based on personal labor developed into state-managed substitution and military taxation.
 
@@ -173,6 +176,9 @@ I also welcome scholarly exchange on Joseon military institutions, military serv
 자세한 정보는 [Kunslab 특허](https://kunslab.com/#patents)에서 확인할 수 있습니다.
 
 ### 🔎 주요 연구 분야와 프로젝트
+
+- **근현대 동아시아 ‘탄소 레짐’의 구축, 팽창, 재편**<br>
+  2026년부터 서강대학교 디지털역사연구소 조은성 교수가 이끄는 이 과제에 공동연구원으로 참여하고 있습니다. 교육부·한국연구재단 인문사회연구소지원사업의 지원을 받습니다.
 
 - **조선 전기 군역제도와 대립(代立)**  
   조선의 호 단위 군역 동원체제가 대립, 곧 다른 사람을 고용하여 군역을 대신 수행하게 하는 관행을 통해 어떻게 변화했는지를 연구합니다. 군역 수행에 수반되는 숨겨진 비용과 부담의 불균등한 귀착, 군사노동 시장의 형성, 대립가의 표준화 과정을 분석합니다. 이를 통해 인신에 대한 직접적인 노동 동원이 국가 관리의 대립과 군역의 조세화로 전환되는 장기적 과정을 설명하고 있습니다.
