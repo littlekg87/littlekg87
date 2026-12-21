@@ -39,10 +39,11 @@ Alongside this traditional historical research, I combine historical criticism w
 
 ### Recent Academic Activities (2026)
 
-As of October 2026, recent additions to my publication list include **five published articles in KCI-indexed journals and one coauthored article forthcoming in December 2026**.
+My 2026 research list includes **eight articles in KCI-indexed journals**, two of them coauthored.
 
 - **Historical RAG, methodology, and teaching:** Recent articles examine RAG design for historical sources, the research landscape of Korean digital history, and the design of undergraduate digital history courses.
-- **Quantitative and spatial history:** Two articles analyze the regional distribution of military personnel, households, and military service categories in early Joseon using the *Sejong Sillok Jiriji*. A study coauthored with 송인주 applies HGIS to state-operated and private mines in late Qing Manchuria (1855–1911); it is forthcoming in December 2026.
+- **Quantitative and spatial history:** Two articles analyze the regional distribution of military personnel, households, and military service categories in early Joseon using the *Sejong Sillok Jiriji*. Inju Song and I used HGIS to compare the locations of state-operated and private mines in late Qing Manchuria (1855–1911).
+- **Digital epigraphy:** In “A Digital History Approach to Inferring Missing Characters in Late Silla–Early Goryeo Eminent Monk Inscriptions” (*Sillasahakpo* 68), Pyeong-seob Lim and I tested how well a language model could suggest missing characters in 18 inscriptions.
 - **Talks and workshops:** Recent activities include a Seoul National University workshop on AI analysis of the Annals of the Joseon Dynasty (August 31), a presentation at 중국사학회 on a digital ontology of the *Huang Qing Zhigong Tu* (October 2), and a talk on a historical AI chatbot at the KOSSDA 제21회 데이터페어 (October 23). My DH2026 contributions covered a hands-on RAG workshop, an Annals-based research interface, and distant reading of Korean historiography.
 
 See [Kunslab publications](https://kunslab.com/#publications) and [talks and lectures](https://kunslab.com/#talks) for the full lists and original titles.
@@ -152,10 +153,11 @@ I also welcome scholarly exchange on Joseon military institutions, military serv
 
 ### 2026년 주요 성과
 
-2026년 10월 기준, 최근 연구성과 목록에 **KCI 등재 학술지 게재 논문 5편과 2026년 12월 게재 예정 공동논문 1편**을 추가했습니다.
+2026년 연구성과 목록에는 공동논문 2편을 포함해 **KCI 등재 학술지 논문 8편**이 있습니다.
 
 - **역사 RAG·연구방법론·교육:** 「역사학에서 RAG는 가능한가?」를 비롯해 한국 디지털역사학의 연구 지형을 재검토하고, 학부 디지털역사학 수업의 설계 전략과 학습 모듈을 다룬 논문을 발표했습니다.
-- **계량사·공간사:** 『세종실록지리지』를 바탕으로 조선 초기 군정의 전국적 분포와 경상도 호구·병종의 분포를 분석한 논문 2편을 발표했습니다. 송인주·김근하 공동연구로 청말 만주 지역(1855~1911) 관영·민영 광산의 공간적 분화를 HGIS로 분석한 논문은 2026년 12월 게재 예정입니다.
+- **계량사·공간사:** 『세종실록지리지』를 바탕으로 조선 초기 군정의 전국적 분포와 경상도 호구·병종의 분포를 분석한 논문 2편을 발표했습니다. 송인주 선생님과 함께 청말 만주 지역(1855~1911) 관영·민영 광산의 공간적 분화를 HGIS로 분석했습니다.
+- **디지털 금석문 연구:** 임평섭 선생님과 함께 쓴 「나말여초 고승비문의 결락자 추론을 위한 디지털역사학적 접근 －최치원･최언위･김정언 찬 비문을 중심으로－」(『신라사학보』 68)에서는 고승비문 18편을 바탕으로 언어모델이 결락자를 얼마나 잘 추론하는지 검토했습니다.
 - **학술발표·워크숍:** 서울대학교 국사학과 BK교육연구단 워크숍(8월 31일), 중국사학회의 『황청직공도』 디지털 온톨로지 연구 발표(10월 2일), KOSSDA 제21회 데이터페어의 조선왕조실록 AI챗봇 설계 사례 특강(10월 23일) 등을 진행했습니다. DH2026에서는 RAG 실습 워크숍, 조선왕조실록 연구 인터페이스, 한국사 연구사의 멀리서 읽기를 다뤘습니다.
 
 전체 서지정보와 활동 목록은 [Kunslab 연구성과](https://kunslab.com/#publications)와 [발표·특강](https://kunslab.com/#talks)에서 확인할 수 있습니다.

@@ -57,12 +57,17 @@ class BilingualSiteTests(unittest.TestCase):
                 self.assertIn(f'href="{talk["slides"]}">{label}</a>', section)
                 self.assertIn(f'href="{talk["github"]}">GitHub</a>', section)
 
-    def test_english_labels_and_forthcoming_count(self):
+    def test_english_labels_and_2026_publications(self):
         page = self.pages['en']
         visible = html.unescape(re.sub('<[^>]+>', '', page))
         self.assertIsNone(re.search('[가-힣]', visible))
-        self.assertIn('KCI forthcoming <span>1</span>', page)
-        self.assertIn('KCI <span>6</span>', page)
+        for lang, marker in [('ko', '게재 예정'), ('en', 'forthcoming')]:
+            section = self.pages[lang].split('id="publications">')[1].split('</section>')[0]
+            year = section.split('class="year-counts"', 1)[1].split('class="year-counts"', 1)[0]
+            self.assertIn('2026', year)
+            self.assertNotIn(marker, year.lower())
+            self.assertIn('KCI <span>8건</span>' if lang == 'ko' else 'KCI <span>8</span>', year)
+            self.assertIn('고승비문' if lang == 'ko' else 'Eminent Monk Inscriptions', year)
         self.assertIn('Unofficial translation', page)
         self.assertNotIn('&lt;i&gt;', page)
         self.assertIn('<i>Dongbuga Yeoksa Nonchong</i> 94', page)
