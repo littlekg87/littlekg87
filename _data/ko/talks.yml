@@ -40,14 +40,14 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
 
 - date: "2026.10.30"
-  kind: "학술발표"
+  kind: "국내학술대회"
   title: "검색하는 아카이브에서 질문하는 아카이브로: RAG기반 조선왕조실록 AI챗봇 설계 연구 사례"
   venue: "율곡국학진흥원 「AI 시대의 지역 데이터와 디지털 아카이브」"
   slides: "https://littlekg87.github.io/lecture/Asksillok_presentation/2026_Yulgok/"
   github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_Yulgok"
 
 - date: "2026.10.28"
-  kind: "콜로키움"
+  kind: "국내학술대회"
   title: "AI 시대의 역사 연구"
   venue: "부산대학교 디지털인문학센터 콜로키움"
   slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
@@ -68,7 +68,7 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_Student_Lecture"
 
 - date: "2026.10.22"
-  kind: "워크숍"
+  kind: "특강"
   title: "냉전기 부산항 구호물자 유통 H-GIS 설계방안"
   venue: "국립부경대학교 해양인문학연구소"
   slides: "https://littlekg87.github.io/lecture/2026_Pukyong_GIS/"
@@ -82,7 +82,7 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_Student_Lecture"
 
 - date: "2026.10.15"
-  kind: "워크숍"
+  kind: "특강"
   title: "AI시대의 역사연구의 가능성"
   venue: "이화여자대학교 사학과"
   slides: "https://littlekg87.github.io/lecture/2026_AI_History/"
@@ -115,19 +115,19 @@
   venue: "경기도교육청 율곡연수원"
 
 - date: "2026.08.31"
-  kind: "워크숍"
+  kind: "특강"
   title: "AI가 읽어낸 조선왕조실록의 패턴들: 세종실록지리지 연구 사례를 중심으로"
   venue: "서울대학교 국사학과 BK교육연구단"
   slides: "https://littlekg87.github.io/lecture/2026_SeoulUnivWorkshop/"
   github: "https://github.com/littlekg87/lecture/tree/main/2026_SeoulUnivWorkshop"
 
 - date: "2026.10 — 2026.11"
-  kind: "비교과강좌"
+  kind: "특강"
   title: "나만의 AI챗봇 만들기"
   venue: "서강대학교 인문학자유전공학부"
 
 - date: "2026.06 — 2026.08"
-  kind: "비교과강좌"
+  kind: "특강"
   title: "AIFA 2기: RAG 기반 AI챗봇 실습"
   venue: "서강대학교 HUSS 포용사회 사업단"
 

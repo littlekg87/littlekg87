@@ -35,7 +35,7 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_AI_History"
 
 - date: "2026.10.30"
-  kind: "학술발표"
+  kind: "국내학술대회"
   title: "From Searchable to Askable Archives: Designing a RAG-Based AI Chatbot for the Annals of the Joseon Dynasty"
   venue: "Regional Data and Digital Archives in the Age of AI, Yulgok Institute of Korean Studies"
   original_title: "검색하는 아카이브에서 질문하는 아카이브로: RAG기반 조선왕조실록 AI챗봇 설계 연구 사례"
@@ -44,7 +44,7 @@
   github: "https://github.com/littlekg87/lecture/tree/main/Asksillok_presentation/2026_Yulgok"
 
 - date: "2026.10.28"
-  kind: "콜로키움"
+  kind: "국내학술대회"
   title: "Historical Research in the Age of AI"
   venue: "Digital Humanities Center Colloquium, Pusan National University"
   original_title: "AI 시대의 역사 연구"
@@ -71,7 +71,7 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_Student_Lecture"
 
 - date: 2026.10.22
-  kind: 워크숍
+  kind: 특강
   title: Designing an HGIS for Relief Supplies Distributed through Busan Port during the Cold War
   venue: Maritime Humanities Research Institute, Pukyong National University
   original_title: 냉전기 부산항 구호물자 유통 H-GIS 설계방안
@@ -89,7 +89,7 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_Student_Lecture"
 
 - date: 2026.10.15
-  kind: 워크숍
+  kind: 특강
   title: Possibilities for Historical Research in the Age of AI
   venue: Department of History, Ewha Womans University
   original_title: AI시대의 역사연구의 가능성
@@ -132,7 +132,7 @@
   original_title: 이순신의 리더쉽과 동아시아 국제전쟁-임진왜란
   translated_title: true
 - date: 2026.08.31
-  kind: 워크숍
+  kind: 특강
   title: 'Patterns in the Annals of the Joseon Dynasty Revealed by AI: A Case Study of the Sejong Sillok Jiriji'
   venue: BK Education and Research Group, Department of Korean History, Seoul National University
   original_title: 'AI가 읽어낸 조선왕조실록의 패턴들: 세종실록지리지 연구 사례를 중심으로'
@@ -141,13 +141,13 @@
   github: "https://github.com/littlekg87/lecture/tree/main/2026_SeoulUnivWorkshop"
 
 - date: 2026.10 — 2026.11
-  kind: 비교과강좌
+  kind: 특강
   title: Building Your Own AI Chatbot
   venue: Division of Interdisciplinary Studies in Humanities, Sogang University
   original_title: 나만의 AI챗봇 만들기
   translated_title: true
 - date: 2026.06 — 2026.08
-  kind: 비교과강좌
+  kind: 특강
   title: 'AIFA, Second Cohort: A Hands-on Workshop on RAG-based AI Chatbots'
   venue: HUSS Inclusive Society Project, Sogang University
   original_title: 'AIFA 2기: RAG 기반 AI챗봇 실습'
